@@ -1,0 +1,205 @@
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+
+
+.container {
+    justify-items: center;
+    align-content: center;
+}
+.header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    width: 60%;
+    padding: 10px;
+}
+.identidade {
+    display: flex;
+    align-items: center;
+}
+.nome {
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+}
+.logo img {
+    height: 55px;
+
+}
+
+
+
+
+.tema {
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;
+    grid-template-rows: 1fr;
+}
+.controle {
+    border-radius: 30px;
+    width: 100%;
+    justify-items: center;
+    align-content: center;
+}
+.controle-bg {
+    background-color: #d9d9d9;
+    width: 30%;
+    border-radius: 30px;
+    padding: 1px;
+}
+.moon-click {
+    background-color: #ffa600;
+    border-radius: 50px;
+    width: 30px;
+    margin: 5px;
+    cursor: pointer;
+}
+.moon-click:focus {
+    justify-self: end;
+}
+.img-moon {
+    justify-self: center;
+    button {
+        background-color: transparent;
+        border: none;
+        border-radius: 50px;
+    }
+}
+.decorationHeader {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;
+    justify-content: end;
+}
+.border1 {
+    border: 2px solid #ffa600;
+    border-radius: 30px;
+    margin-bottom: 2.5px;
+    width: 90%;
+}
+.border2 {
+    border: 2px solid #ffa600;
+    border-radius: 30px;
+    margin-top: 2.5px;
+    width: 90%;
+}
+.card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    background-color: rgba(255, 255, 255, 0.13);
+    width: 60%;
+    height: 90%;
+    border-radius: 14px;
+    box-shadow: rgba(0, 0, 0, 0.15) 2.4px 2.4px 3.2px;;
+}
+.left {
+    align-content: center;
+    justify-items: center;
+    color: white;
+    padding: 50px;
+}
+.tittle {
+    text-align: left;
+    font-size: 30px;
+    width: 100%;
+}
+.tittle2 {
+    font-size: 50px;
+    text-align: left;
+    width: 100%;
+}
+.imgbee img{
+    height: 150px;
+}
+
+
+.right {
+    justify-items: center;
+    align-content: center;
+    color: white;
+}
+.forms {
+    background-color: transparent;
+}
+.campos {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    padding: 5px;
+    width: 100%;
+    align-content: center;
+    input{
+        background-color: #ffa600;
+        color: #1f1c31;
+        border: none;
+        border-radius: 17px;
+        padding: 5px;
+    }
+}
+.junta {
+    width: 100%;
+}
+.botao button {
+    background-color: #ffa600;
+    color: #1f1c31;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    border-radius: 30px;
+    height: 30px;
+    width: 90px;
+    margin: 10px;
+    transition: 0.3s ease-in-out;
+}
+.botao button:hover {
+    background-color: transparent;
+    color: #ffa600;
+    border: 1px solid #ffa600;
+}
+
+.others {
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    justify-self: center;
+    align-content: center;
+    align-self: center;
+    background-color: transparent;
+}
+.icons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.google {
+    justify-self: center;
+    img{
+        height: 30px;
+    }
+}
+.facebook {
+    justify-self: center;
+    img{
+        height: 30px;
+    }
+}
+.github {
+    justify-self: center;
+    img{
+        height: 30px;
+    }
+    z-index: 1;
+}
+.decorationForms {
+    position: absolute;
+    justify-self: right;
+    top: 413px;
+    img{
+        width: 100px;
+    }
+}
